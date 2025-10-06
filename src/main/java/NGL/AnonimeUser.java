@@ -1,12 +1,11 @@
 package NGL;
-public class AnonimeUser{
-    private final int id;
 
+public class AnonimeUser extends User{
     public AnonimeUser(int id){
-        this.id = id;
+        super(id);
     }
-
-    public int GetId(){
-        return this.id;
+    @Override
+    public String toString(){
+        return "OfficialUser: [ "+getId()+" ]";
     }
 }

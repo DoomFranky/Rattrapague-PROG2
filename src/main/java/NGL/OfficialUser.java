@@ -1,6 +1,6 @@
 package NGL;
 
-public class OfficialUser extends AnonimeUser{
+public class OfficialUser extends User{
     private final String lastName;
     private final String fisrtName;
     private final String email;
@@ -19,5 +19,10 @@ public class OfficialUser extends AnonimeUser{
     }
     public String GetEmail(){
         return this.email;
+    }
+
+    @Override
+    public String toString(){
+        return "OfficialUser: ["+getId()+" ,"+lastName+" ,"+fisrtName+" ,"+email+" ]";
     }
 }
